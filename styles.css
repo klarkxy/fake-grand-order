@@ -43,3 +43,5 @@
   font-display: swap;
   src: url(assets/fonts/fgo-3.ttf) format('truetype');
 }
+
+.settings-row>a.secondary{text-decoration:none;white-space:nowrap}
