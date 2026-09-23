@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "name": "Mash Kyrielight",
+    "type": "portrait",
+    "url": "https://static.atlasacademy.io/NA/CharaGraph/800100/800100a@1.png",
+    "bytes": 445944
+  },
+  {
+    "id": 1,
+    "name": "Mash Kyrielight",
+    "type": "figure",
+    "url": "https://static.atlasacademy.io/NA/CharaFigure/8001000/8001000_merged.png",
+    "bytes": 1237619
+  },
+  {
+    "id": 1,
+    "name": "Mash Kyrielight",
+    "type": "face",
+    "url": "https://static.atlasacademy.io/NA/Faces/f_8001000.png",
+    "bytes": 29479
+  },
+  {
+    "id": 1,
+    "name": "Mash Kyrielight",
+    "type": "command",
+    "url": "https://static.atlasacademy.io/NA/Servants/Commands/800100/card_servant_1.png",
+    "bytes": 49957
+  },
+  {
+    "id": 2,
+    "name": "Altria Pendragon",
+    "type": "portrait",
+    "url": "https://static.atlasacademy.io/NA/CharaGraph/100100/100100a@1.png",
+    "bytes": 496632
+  },
+  {
+    "id": 2,
+    "name": "Altria Pendragon",
+    "type": "figure",
+    "url": "https://static.atlasacademy.io/NA/CharaFigure/1001000/1001000_merged.png",
+    "bytes": 752920
+  },
+  {
+    "id": 2,
+    "name": "Altria Pendragon",
+    "type": "face",
+    "url": "https://static.atlasacademy.io/NA/Faces/f_1001000.png",
+    "bytes": 30504
+  },
+  {
+    "id": 2,
+    "name": "Altria Pendragon",
+    "type": "command",
+    "url": "https://static.atlasacademy.io/NA/Servants/Commands/100100/card_servant_1.png",
+    "bytes": 56912
+  },
+  {
+    "id": 3,
+    "name": "Altria Pendragon (Alter)",
+    "type": "portrait",
+    "url": "https://static.atlasacademy.io/NA/CharaGraph/100200/100200a@1.png",
+    "bytes": 475313
+  },
+  {
+    "id": 3,
+    "name": "Altria Pendragon (Alter)",
+    "type": "figure",
+    "url": "https://static.atlasacademy.io/NA/CharaFigure/1002000/1002000_merged.png",
+    "bytes": 781841
+  },
+  {
+    "id": 3,
+    "name": "Altria Pendragon (Alter)",
+    "type": "face",
+    "url": "https://static.atlasacademy.io/NA/Faces/f_1002000.png",
+    "bytes": 29796
+  },
+  {
+    "id": 3,
+    "name": "Altria Pendragon (Alter)",
+    "type": "command",
+    "url": "https://static.atlasacademy.io/NA/Servants/Commands/100200/card_servant_1.png",
+    "bytes": 64622
+  },
+  {
+    "id": 11,
+    "name": "Emiya",
+    "type": "portrait",
+    "url": "https://static.atlasacademy.io/NA/CharaGraph/200100/200100a@1.png",
+    "bytes": 378176
+  },
+  {
+    "id": 11,
+    "name": "Emiya",
+    "type": "figure",
+    "url": "https://static.atlasacademy.io/NA/CharaFigure/2001000/2001000_merged.png",
+    "bytes": 597220
+  },
+  {
+    "id": 11,
+    "name": "Emiya",
+    "type": "face",
+    "url": "https://static.atlasacademy.io/NA/Faces/f_2001000.png",
+    "bytes": 21574
+  },
+  {
+    "id": 11,
+    "name": "Emiya",
+    "type": "command",
+    "url": "https://static.atlasacademy.io/NA/Servants/Commands/200100/card_servant_1.png",
+    "bytes": 48109
+  },
+  {
+    "id": 12,
+    "name": "Gilgamesh",
+    "type": "portrait",
+    "url": "https://static.atlasacademy.io/NA/CharaGraph/200200/200200a@1.png",
+    "bytes": 522323
+  },
+  {
+    "id": 12,
+    "name": "Gilgamesh",
+    "type": "figure",
+    "url": "https://static.atlasacademy.io/NA/CharaFigure/2002000/2002000_merged.png",
+    "bytes": 741152
+  },
+  {
+    "id": 12,
+    "name": "Gilgamesh",
+    "type": "face",
+    "url": "https://static.atlasacademy.io/NA/Faces/f_2002000.png",
+    "bytes": 26744
+  },
+  {
+    "id": 12,
+    "name": "Gilgamesh",
+    "type": "command",
+    "url": "https://static.atlasacademy.io/NA/Servants/Commands/200200/card_servant_1.png",
+    "bytes": 75041
+  },
+  {
+    "id": 17,
+    "name": "Cú Chulainn",
+    "type": "portrait",
+    "url": "https://static.atlasacademy.io/NA/CharaGraph/300100/300100a@1.png",
+    "bytes": 606707
+  },
+  {
+    "id": 17,
+    "name": "Cú Chulainn",
+    "type": "figure",
+    "url": "https://static.atlasacademy.io/NA/CharaFigure/3001000/3001000_merged.png",
+    "bytes": 741134
+  },
+  {
+    "id": 17,
+    "name": "Cú Chulainn",
+    "type": "face",
+    "url": "https://static.atlasacademy.io/NA/Faces/f_3001000.png",
+    "bytes": 31054
+  },
+  {
+    "id": 17,
+    "name": "Cú Chulainn",
+    "type": "command",
+    "url": "https://static.atlasacademy.io/NA/Servants/Commands/300100/card_servant_1.png",
+    "bytes": 66191
+  },
+  {
+    "id": 31,
+    "name": "Medea",
+    "type": "portrait",
+    "url": "https://static.atlasacademy.io/NA/CharaGraph/500100/500100a@1.png",
+    "bytes": 481430
+  },
+  {
+    "id": 31,
+    "name": "Medea",
+    "type": "figure",
+    "url": "https://static.atlasacademy.io/NA/CharaFigure/5001000/5001000_merged.png",
+    "bytes": 764511
+  },
+  {
+    "id": 31,
+    "name": "Medea",
+    "type": "face",
+    "url": "https://static.atlasacademy.io/NA/Faces/f_5001000.png",
+    "bytes": 29342
+  },
+  {
+    "id": 31,
+    "name": "Medea",
+    "type": "command",
+    "url": "https://static.atlasacademy.io/NA/Servants/Commands/500100/card_servant_1.png",
+    "bytes": 58681
+  },
+  {
+    "id": 47,
+    "name": "Heracles",
+    "type": "portrait",
+    "url": "https://static.atlasacademy.io/NA/CharaGraph/700100/700100a@1.png",
+    "bytes": 449570
+  },
+  {
+    "id": 47,
+    "name": "Heracles",
+    "type": "figure",
+    "url": "https://static.atlasacademy.io/NA/CharaFigure/7001000/7001000_merged.png",
+    "bytes": 908285
+  },
+  {
+    "id": 47,
+    "name": "Heracles",
+    "type": "face",
+    "url": "https://static.atlasacademy.io/NA/Faces/f_7001000.png",
+    "bytes": 28046
+  },
+  {
+    "id": 47,
+    "name": "Heracles",
+    "type": "command",
+    "url": "https://static.atlasacademy.io/NA/Servants/Commands/700100/card_servant_1.png",
+    "bytes": 69798
+  },
+  {
+    "id": 59,
+    "name": "Jeanne d'Arc",
+    "type": "portrait",
+    "url": "https://static.atlasacademy.io/NA/CharaGraph/900100/900100a@1.png",
+    "bytes": 426043
+  },
+  {
+    "id": 59,
+    "name": "Jeanne d'Arc",
+    "type": "figure",
+    "url": "https://static.atlasacademy.io/NA/CharaFigure/9001000/9001000_merged.png",
+    "bytes": 1286414
+  },
+  {
+    "id": 59,
+    "name": "Jeanne d'Arc",
+    "type": "face",
+    "url": "https://static.atlasacademy.io/NA/Faces/f_9001000.png",
+    "bytes": 32761
+  },
+  {
+    "id": 59,
+    "name": "Jeanne d'Arc",
+    "type": "command",
+    "url": "https://static.atlasacademy.io/NA/Servants/Commands/900100/card_servant_1.png",
+    "bytes": 73715
+  }
+]
